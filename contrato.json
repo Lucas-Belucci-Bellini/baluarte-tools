@@ -1,0 +1,71 @@
+{
+  "$schema": "https://github.com/Lucas-Belucci-Bellini/baluarte-docs/blob/main/contrato.schema.json",
+  "nome": "baluarte-tools",
+  "titulo": "Ferramentas",
+  "versao": "0.0.0",
+  "maturidade": "backlog",
+  "dono": "Lucas-Belucci-Bellini",
+  "responsabilidade": "Catálogo de ferramentas técnicas, calculadoras, editores e utilitários.",
+  "onda": 3,
+  "prioridade": "P1",
+  "rotas": [
+    "/ferramentas",
+    "/editor",
+    "/json-studio",
+    "/qr-studio",
+    "/git-helper",
+    "/terminal",
+    "/calc-cientifica",
+    "/calc-numerica",
+    "/calculadoras",
+    "/tabela-verdade",
+    "/tabela-periodica",
+    "/graficos",
+    "/simbolos",
+    "/color-studio",
+    "/regex",
+    "/logic-sim",
+    "/portas",
+    "/morse",
+    "/ocr",
+    "/find",
+    "/utilidades",
+    "/apis",
+    "/codigo",
+    "/gerar-codigo",
+    "/jogos",
+    "/batalha-naval",
+    "/guia-pc",
+    "/baixar",
+    "/mapa",
+    "/triangulacao",
+    "/radar",
+    "/visao",
+    "/comms",
+    "/geo"
+  ],
+  "eventos": {
+    "emite": [
+      "toast"
+    ],
+    "consome": [
+      "route:change"
+    ]
+  },
+  "dependencias": [
+    "baluarte-core",
+    "baluarte-shell"
+  ],
+  "dependentes": [],
+  "integracao": {
+    "modo": "modulo-esm",
+    "orquestrador": "baluarte-core",
+    "registro": "registrarModulo(contrato, montar)",
+    "status": "proposto"
+  },
+  "inventario": {
+    "origem": "Lucas-Belucci-Bellini/Projeto-Baluarte",
+    "gerado_em": "2026-08-01",
+    "arquivos": 100
+  }
+}
